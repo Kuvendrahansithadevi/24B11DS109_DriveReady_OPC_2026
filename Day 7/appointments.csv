@@ -1,0 +1,2 @@
+patient_name,treatment,date,time_slot,is_urgent,fee
+Karthik,teeth cleaning,tomorrow,11 AM,False,1200
